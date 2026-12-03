@@ -35,3 +35,4 @@ nav.links { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--lin
 .cards .box { margin: 0; }
 .cards h2 { border: 0; margin: 0 0 4px; padding: 0; font-size: 17px; }
 .cards p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.lang { margin: -4px 0 4px; text-align: right; font-size: 14px; }
